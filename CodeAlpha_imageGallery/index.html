@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Visual<span>Gallery.</span></h1>
+        <p>Explore the beauty of the world through photography.</p>
+    </header>
+
+    <main>
+        <nav class="filters">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="nature">Nature</button>
+            <button data-filter="architecture">Architecture</button>
+            <button data-filter="travel">Travel</button>
+        </nav>
+
+        <section class="gallery" id="gallery">
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" alt="Mountain lake">
+                <div class="overlay"><h3>Mountain Lake</h3></div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800" alt="Modern architecture">
+                <div class="overlay"><h3>Modern Design</h3></div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Travel landscape">
+                <div class="overlay"><h3>Adventure</h3></div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Forest">
+                <div class="overlay"><h3>Green Forest</h3></div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800" alt="White building">
+                <div class="overlay"><h3>Architecture</h3></div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" alt="Mountain travel">
+                <div class="overlay"><h3>Mountain Escape</h3></div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="close" id="close">&times;</button>
+        <button class="prev" id="prev">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Selected gallery image">
+            <p id="counter"></p>
+        </div>
+
+        <button class="next" id="next">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
